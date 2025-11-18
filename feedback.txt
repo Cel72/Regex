@@ -1,0 +1,11 @@
+(1/1) - found that "make p1" command returns the expected matches
+(1/1) - found that "make p2" command returns the expected matches
+(1/1) - found that "make p3" command returns the expected matches
+(1/1) - found that "make p4" command returns the expected matches
+(1/1) - found that "make p5" command returns the expected matches
+(1/1) - found that your p1 regex matches the expect results of the first 20 lines in the provided csv
+(1/1) - found that your p2 regex matches the expect results of the first 20 lines in the provided csv
+(1/1) - found that your p3 regex matches the expect results of the first 20 lines in the provided csv
+(1/1) - found that your p4 regex matches the expect results of the first 20 lines in the provided csv
+(1/1) - found that your p5 regex matches the expect results of the first 20 lines in the provided csv
+TOTAL:  10 / 10
